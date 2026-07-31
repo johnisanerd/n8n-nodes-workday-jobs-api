@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-workday-jobs-api",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Get every job posting from any Workday careers site: titles, locations, posted dates, pay ranges, and apply URLs as structured items. Apify-backed n8n community node, pay-per-result, and usable as an AI agent tool.",
 	"keywords": [
 		"n8n-community-node-package",
