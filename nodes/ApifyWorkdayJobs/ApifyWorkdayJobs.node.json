@@ -1,0 +1,35 @@
+{
+	"node": "n8n-nodes-workday-jobs-api",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Data & Storage",
+		"Analytics"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.apify.com/platform/integrations/n8n"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://apify.com/johnvc/workday-careers-api?fpr=9n7kx3"
+			}
+		]
+	},
+	"alias": [
+		"workday",
+		"workday jobs",
+		"workday careers",
+		"myworkdayjobs",
+		"job postings",
+		"job listings",
+		"careers site",
+		"ats",
+		"hiring",
+		"recruiting",
+		"salary data",
+		"apify"
+	]
+}
